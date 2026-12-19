@@ -8,9 +8,9 @@ Rose Health Connect is an African-led proposal to improve public service across 
 
 ### Try the prototype
 
-**[Download the interactive maternity demo (HTML)](https://github.com/MontsengMothae/Rose-Health-Connect/raw/refs/heads/main/docs/index.html)**
+**[Open the live demo](https://montsengmothae.github.io/Rose-Health-Connect/)** · [Download for offline use](https://github.com/MontsengMothae/Rose-Health-Connect/raw/refs/heads/main/docs/index.html)
 
-Open the downloaded file in your browser. Choose **Patient kiosk** to see what happens when someone arrives at 04:00, or **Explore a sample shift** to follow a ward handover and see how patients receive updates when the theatre list changes.
+Choose **Patient kiosk** to see what happens when someone arrives at 04:00, or **Explore a sample shift** to follow a ward handover and see how patients receive updates when the theatre list changes.
 
 Use fictional information only. The demo saves progress in your browser. Choose **Restart demo** to clear the shift.
 
