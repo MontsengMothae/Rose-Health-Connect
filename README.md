@@ -6,7 +6,15 @@ A patient reaches the hospital at 04:00. The clinic opens at 07:00. How does she
 
 Rose Health Connect is an African-led proposal to improve public service across hospitals and referring clinics. It connects arrival, registration, admission, ward placement, theatre scheduling, records, discharge and follow-up. Patients should know what happens next. Staff should know who is waiting, what is outstanding and who is responsible for the next step.
 
-**Project status** · Concept and pilot proposal. The proposed starting site is the maternity unit at Rahima Moosa Mother and Child Hospital in Gauteng, South Africa. The hospital would need to validate the design and approve any pilot. This repository describes intended workflows. It contains no live service or patient records.
+### Try the prototype
+
+**[Download the interactive maternity demo (HTML)](https://github.com/MontsengMothae/Rose-Health-Connect/raw/refs/heads/main/docs/index.html)**
+
+Open the downloaded file in your browser. Choose **Patient kiosk** to see what happens when someone arrives at 04:00, or **Explore a sample shift** to follow a ward handover and see how patients receive updates when the theatre list changes.
+
+Use fictional information only. The demo saves progress in your browser. Choose **Restart demo** to clear the shift.
+
+**Project status** · Interactive prototype and pilot proposal. The proposed starting site is the maternity unit at Rahima Moosa Mother and Child Hospital in Gauteng, South Africa. The hospital would need to validate the design and approve any pilot. This repository describes intended workflows. It contains no live service or patient records.
 
 ## Why I started Rose Health Connect
 
